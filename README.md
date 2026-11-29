@@ -48,7 +48,7 @@ Each synthetic pair is therefore `(generated image, conditioning mask)`. The ana
 | `hybrid_no_qc` | ✓ | latent-perturbed VAE → refiner | – |
 | `hybrid_qc` | ✓ | latent-perturbed VAE → refiner | ✓ |
 
-Each condition is trained across **5 folds × 3 seeds (42, 1337, 2026)**. All generative and QC models are fitted **inside each fold on training patients only**. Validation patients are used only for early stopping, and test patients are scored once at the end.
+Each condition is trained across **5 folds × 2 seeds (42, 1337)**. All generative and QC models are fitted **inside each fold on training patients only**. Validation patients are used only for early stopping, and test patients are scored once at the end.
 
 ---
 
@@ -193,7 +193,7 @@ Aggregation is **strict**. If any configured seed, fold or condition is missing,
 
 - ACDC is a single-centre dataset. External validation and clinician reader studies aren't included.
 - Reported performance figures count as evidence only after a complete real-data run produces matching artifacts and the claim audit supports them.
-- The full study (6 conditions × 5 folds × 3 seeds, with generative models retrained per fold) is computationally expensive.
+- The full study (6 conditions × 5 folds × 2 seeds, with generative models retrained per fold) is computationally expensive.
 
 ---
 
